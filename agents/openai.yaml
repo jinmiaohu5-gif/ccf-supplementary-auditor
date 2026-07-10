@@ -1,0 +1,4 @@
+interface:
+  display_name: "CCF Supplementary Auditor"
+  short_description: "Audit anonymous supplementary submission packages"
+  default_prompt: "Use $ccf-supplementary-auditor to audit this supplementary package for anonymity leaks and submission readiness."
